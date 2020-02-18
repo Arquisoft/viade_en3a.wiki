@@ -1,3 +1,4 @@
 # Contributions made
 ## Documentation
-* Wrote technical constraints
+* Wrote Technical Constraints
+* Wrote Solution Strategy
