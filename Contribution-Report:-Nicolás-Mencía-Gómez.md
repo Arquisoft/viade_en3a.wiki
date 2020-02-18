@@ -1,6 +1,6 @@
 # Contributions made
 ## Documentation
-* Wrote Introduction & Goals
+* Wrote Introduction & Goals, beside @drastur
 * Wrote Quality Requirements
 * Reviewed Risks and Technical Debt
 ## Minutes
