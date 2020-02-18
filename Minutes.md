@@ -6,3 +6,4 @@ Here you can check all of the minutes ordered by chronological order:
 * [06/02/20 (1)](https://github.com/Arquisoft/viade_en3a/wiki/MM_06-02-2020-(1))
 * [06/02/20 (2)](https://github.com/Arquisoft/viade_en3a/wiki/MM_06-02-2020-(2))
 * [13/02/20](https://github.com/Arquisoft/viade_en3a/wiki/MM_13-02-2020)
+* [18/02/20](https://github.com/Arquisoft/viade_en3a/wiki/MM_18-02-2020)
