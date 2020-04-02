@@ -5,7 +5,7 @@
 ## Implementation
 * Feature: Notifications
 * Feature: Listing friends (for sharing routes)
-* Feature: NavBar
+* Feature: Navigation Bar
 * Feature: Login & Logout
 * Feature: Start Carousel
 * Feature: Sharing view
