@@ -14,7 +14,7 @@
 
 ## Functionalities
 * Adapting application and route model to ViadeSpec
-* Revisit internal route management model
+* Revisiting internal route management model
 * Route card and route listing view
 * Info view redesign
 * Some tests
