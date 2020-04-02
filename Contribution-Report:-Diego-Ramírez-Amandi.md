@@ -1,7 +1,8 @@
 # Contributions made
 ## Documentation
-* Wrote Introduction & Goals
+* Wrote Introduction & Goals v0.1
 * Wrote Technical risks
+* Rewrote Introduction & Goals v1.0
 ## Implementation
 * Feature: Notifications
 * Feature: Listing friends (for sharing routes)
